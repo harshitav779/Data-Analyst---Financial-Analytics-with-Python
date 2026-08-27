@@ -1,0 +1,1 @@
+Educational portfolio project. Dataset is synthetic and created for learning purposes.
